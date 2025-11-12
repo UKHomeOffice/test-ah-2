@@ -1,0 +1,28 @@
+# API Reference
+
+## Base URL
+`https://api.yourdomain.com/v1`
+
+## Authentication
+- **Type**: Bearer Token  
+- **Header**: `Authorization: Bearer <your_token>`
+
+## Endpoints
+
+### `GET /users`
+**Description**: Fetch all users.  
+
+**Request**:
+```http
+GET /users HTTP/1.1
+Host: api.yourdomain.com
+
+**Resoonse**:
+
+
+{
+  "data": [
+    { "id": 1, "name": "Alice" },
+    { "id": 2, "name": "Bob" }
+  ]
+}

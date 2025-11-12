@@ -1,0 +1,63 @@
+# --- Java & Spring Boot ---
+# Compiled class files
+*.class
+/target/
+/bin/
+/out/
+
+# Build tool artifacts (Maven/Gradle)
+.mvn/
+.gradle/
+mvnw
+gradlew
+build/
+!gradle/wrapper/gradle-wrapper.jar  # Keep the Gradle wrapper JAR
+
+# Logs
+*.log
+spring.log
+
+# Local database files (e.g., H2)
+*.h2.db
+*.mv.db
+
+# --- IDEs and Editors ---
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# --- Spring Boot Configuration ---
+# Exclude local/environment-specific config files, keep defaults
+/src/main/resources/application-*.properties
+/src/main/resources/application-*.yml
+/src/main/resources/application-*.yaml
+
+# --- Docker ---
+# Local Docker configurations
+Dockerfile.local
+
+# --- Environment and Secrets ---
+.env
+*.env
+.env.local
+*.jks
+*.p12
+*.cer
+*.pem
+.keystore
+
+# --- Miscellaneous ---
+.DS_Store  # macOS
+*.swp      # Vim swap files (optional, remove if not using Vim)
+
+# --- CI/CD ---
+# Local CI/CD configs
+.github/workflows/*-local.yml
